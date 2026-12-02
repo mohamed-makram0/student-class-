@@ -1,0 +1,37 @@
+body {
+  font-family: "Cairo", "Segoe UI", Tahoma, sans-serif;
+  background-color: #f3f5f8;
+  color: #1f2a37;
+}
+
+.panel {
+  border: 1px solid #dde3ea;
+  border-radius: 0.75rem;
+  box-shadow: 0 1px 3px rgba(31, 42, 55, 0.06);
+}
+
+.btn-primary {
+  background-color: #1f4e79;
+  border-color: #1f4e79;
+}
+
+.btn-primary:hover,
+.btn-primary:focus {
+  background-color: #173c5d;
+  border-color: #173c5d;
+}
+
+.form-control:focus {
+  border-color: #1f4e79;
+  box-shadow: 0 0 0 0.2rem rgba(31, 78, 121, 0.2);
+}
+
+#errorBox {
+  font-weight: 600;
+}
+
+.report-avg {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: #1f4e79;
+}
